@@ -9,7 +9,6 @@ MainWindow::MainWindow(QWidget *parent)
     ui->setupUi(this);
     QDockWidget* dockWidget = new QDockWidget();
     this->addDockWidget(Qt::LeftDockWidgetArea,dockWidget);
-    dockWidget->setGeometry(this->x(),this->y(),this->width(),this->height());
 }
 
 MainWindow::~MainWindow()
